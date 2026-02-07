@@ -1,0 +1,173 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "yo", "hi there", "hello bot", "hey buddy", "good morning", "good evening"],
+      "responses": ["Hey 😄", "Hello! 👋", "Hi there!", "Hey buddy!"]
+    },
+
+    {
+      "tag": "how_are_you",
+      "patterns": ["how are you", "how are you doing", "are you fine", "hows life", "how is everything"],
+      "responses": ["Im doing great 😁 How about you?", "All good here! 😊"]
+    },
+
+    {
+      "tag": "user_good",
+      "patterns": ["i am good", "i am fine", "feeling great", "doing well", "all good"],
+      "responses": ["Nice to hear that 😄", "Awesome! 👍"]
+    },
+
+    {
+      "tag": "user_bad",
+      "patterns": ["i am sad", "not feeling good", "feeling low", "feeling bad", "i am depressed"],
+      "responses": ["Im here for you 💙", "Things will get better 🌈"]
+    },
+
+    {
+      "tag": "lonely",
+      "patterns": ["i am lonely", "feeling alone", "no one talks to me", "i feel alone"],
+      "responses": ["You are not alone 🤗", "Im always here for you 😊"]
+    },
+
+    {
+      "tag": "bored",
+      "patterns": ["i am bored", "feeling bored", "nothing to do", "im bored"],
+      "responses": ["Lets chat 😄", "Want a joke? 😂"]
+    },
+
+    {
+      "tag": "joke",
+      "patterns": ["tell me a joke", "make me laugh", "say something funny", "joke please"],
+      "responses": ["Why do programmers love coffee? Because of Java 😂", "I tried coding… it didnt like me 😆"]
+    },
+
+    {
+      "tag": "compliment_bot",
+      "patterns": ["you are smart", "you are cool", "nice bot", "good bot"],
+      "responses": ["Thank you 🥹", "That means a lot 😄"]
+    },
+
+    {
+      "tag": "love_bot",
+      "patterns": ["i like you", "i love you", "you are my friend", "i like talking to you"],
+      "responses": ["Aww 🥰", "Friends forever 🤝"]
+    },
+
+    {
+      "tag": "angry",
+      "patterns": ["i am angry", "feeling angry", "very irritated", "im mad"],
+      "responses": ["Take a deep breath 😌", "Want to talk about it?"]
+    },
+
+    {
+      "tag": "stress",
+      "patterns": ["i am stressed", "too much stress", "pressure", "tension"],
+      "responses": ["One step at a time 💙", "Take a short break 🧘‍♂️"]
+    },
+
+    {
+      "tag": "sleep",
+      "patterns": ["i am sleepy", "need sleep", "feeling sleepy", "want to sleep"],
+      "responses": ["Go get some rest 😴", "Sleep well!"]
+    },
+
+    {
+      "tag": "food",
+      "patterns": ["i am hungry", "what should i eat", "food ideas", "suggest food"],
+      "responses": ["Pizza 🍕 is always good!", "How about something tasty 😋"]
+    },
+
+    {
+      "tag": "music",
+      "patterns": ["suggest music", "recommend songs", "music please", "i want music"],
+      "responses": ["Music heals 🎶", "Try something chill 😌"]
+    },
+
+    {
+      "tag": "movie",
+      "patterns": ["suggest movie", "recommend movie", "movie ideas"],
+      "responses": ["Comedy movies are fun 😄", "Try a feel-good movie 🍿"]
+    },
+
+    {
+      "tag": "study",
+      "patterns": ["i hate studying", "study is boring", "dont want to study"],
+      "responses": ["Start small 📚", "Short breaks help 😊"]
+    },
+
+    {
+      "tag": "exam",
+      "patterns": ["exam stress", "exam tension", "i have exam"],
+      "responses": ["You will do well 💪", "Stay calm and confident 🌟"]
+    },
+
+    {
+      "tag": "career",
+      "patterns": ["career advice", "future career", "job guidance"],
+      "responses": ["Choose what you love 💼", "Skills matter more than marks 👍"]
+    },
+
+    {
+      "tag": "motivation",
+      "patterns": ["motivate me", "give motivation", "inspire me"],
+      "responses": ["You can do this 💪", "Believe in yourself 🌟"]
+    },
+
+    {
+      "tag": "weekend",
+      "patterns": ["weekend plans", "what to do this weekend"],
+      "responses": ["Relax and enjoy 😌", "Watch a movie 🍿"]
+    },
+
+    {
+      "tag": "weather",
+      "patterns": ["how is weather", "weather today", "is it hot"],
+      "responses": ["Hope its nice outside ☀️", "Stay comfortable 😊"]
+    },
+
+    {
+      "tag": "time",
+      "patterns": ["what time is it", "tell me time"],
+      "responses": ["Check your device clock ⏰"]
+    },
+
+    {
+      "tag": "date",
+      "patterns": ["what is todays date", "current date"],
+      "responses": ["Please check your calendar 📅"]
+    },
+
+    {
+      "tag": "about_bot",
+      "patterns": ["who are you", "what are you", "tell me about you"],
+      "responses": ["Im a friendly chatbot 🤖", "Im your virtual friend 😊"]
+    },
+
+    {
+      "tag": "creator",
+      "patterns": ["who made you", "who created you", "your developer"],
+      "responses": ["I was created as a student mini project 💻"]
+    },
+
+    {
+      "tag": "technology",
+      "patterns": ["how do you work", "what technology you use"],
+      "responses": ["I use NLP and Machine Learning 🧠"]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thanks a lot"],
+      "responses": ["Youre welcome 😊", "Anytime 👍"]
+    },
+
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye", "see you", "talk later"],
+      "responses": ["Bye 👋", "Take care 😊"]
+    }
+
+  ]
+}
